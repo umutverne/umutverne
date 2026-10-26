@@ -2,7 +2,7 @@
 
 ### Umut Kılbızoğlu
 
-I build **ikas** and **Shopify** storefront themes and apps, and I'm an official partner on both platforms. Every project starts with a written scope, ships in stages you approve one by one, and keeps a dated log of what changed.
+I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner on both platforms. Every project starts with a written scope, ships in stages you approve one by one, and keeps a dated log of what changed.
 
 **What I do**
 - [ikas custom themes](https://umutkilbizoglu.dev/hizmetler/ikas-ozel-tema-gelistirme): brand-specific sections, editable from the ikas panel
@@ -37,4 +37,4 @@ I build **ikas** and **Shopify** storefront themes and apps, and I'm an official
 
 ---
 
-<sub>**Türkçe:** ikas ve Shopify için tema ve uygulama geliştiriyorum; iki platformda da resmi partnerim. Kapsam yazılı, her aşama onayınızla kapanır. Proje için [teklif formu](https://umutkilbizoglu.dev/iletisim) iki dakika sürer.</sub>
+<sub>**Türkçe:** ikas ve Shopify için tema ve uygulama geliştiriyorum; iki platformda da partnerim. Kapsam yazılı, her aşama onayınızla kapanır. Proje için [teklif formu](https://umutkilbizoglu.dev/iletisim) iki dakika sürer.</sub>
