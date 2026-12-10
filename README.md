@@ -1,19 +1,27 @@
-<a href="https://umutkilbizoglu.dev"><img src="https://umutkilbizoglu.dev/og.jpg" alt="Umut Kılbızoğlu — ikas & Shopify themes and apps" width="100%"></a>
+<a href="https://umutkilbizoglu.com"><img src="https://umutkilbizoglu.com/og.jpg" alt="Umut Kılbızoğlu: ikas & Shopify themes and apps" width="100%"></a>
 
 ### Umut Kılbızoğlu
 
-I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner on both platforms. Every project starts with a written scope, ships in stages you approve one by one, and keeps a dated log of what changed.
+I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner on both platforms. Based in Kayseri, working with stores across Türkiye. Every project starts with a written scope, ships in stages you approve one by one, and keeps a dated log of what changed.
 
 **What I do**
-- [ikas custom themes](https://umutkilbizoglu.dev/hizmetler/ikas-ozel-tema-gelistirme): brand-specific sections, editable from the ikas panel
-- [Shopify custom themes](https://umutkilbizoglu.dev/hizmetler/shopify-ozel-tema-gelistirme): Online Store 2.0, written in Liquid from scratch
-- [ikas apps and integrations](https://umutkilbizoglu.dev/hizmetler/ikas-uygulama-gelistirme): stock, order, invoice and marketing flows on the ikas API
-- [Store migrations](https://umutkilbizoglu.dev/hizmetler/magaza-tasima) to ikas or Shopify, with a full 301 redirect plan
-- [Speed and technical SEO](https://umutkilbizoglu.dev/hizmetler/hiz-ve-teknik-seo): LCP, CLS, INP and structured data
+- [ikas custom themes](https://umutkilbizoglu.com/hizmetler/ikas-ozel-tema-gelistirme): brand-specific sections, editable from the ikas panel
+- [Shopify custom themes](https://umutkilbizoglu.com/hizmetler/shopify-ozel-tema-gelistirme): Online Store 2.0, written in Liquid from scratch
+- [ikas apps and integrations](https://umutkilbizoglu.com/hizmetler/ikas-uygulama-gelistirme): stock, order, invoice and marketing flows on the ikas API
+- [Store migrations](https://umutkilbizoglu.com/hizmetler/magaza-tasima) to ikas or Shopify, with a full 301 redirect plan
+- [Speed and technical SEO](https://umutkilbizoglu.com/hizmetler/hiz-ve-teknik-seo): LCP, CLS, INP and structured data
 
-**ikas apps**
-- [SEO Health Check](https://umutkilbizoglu.dev/projeler/seo-saglik): scores every product the way Google sees it and fixes missing SEO titles and descriptions in one click
-- [Newsletter Popup](https://umutkilbizoglu.dev/projeler/bulten-popup): asks for an email at the right moment, issues a single-use discount code, adds the subscriber to ikas customers
+**Apps on the ikas App Store**
+
+| App | What it does |
+| --- | --- |
+| [SEO Health Check](https://apps.ikas.com/tr/uygulama/31efffa7-122c-4869-8863-dbd6faf115f4) | Scores every product the way Google sees it and fixes missing SEO titles and descriptions |
+| [Bulk Product Editor](https://apps.ikas.com/tr/uygulama/b23b4195-3acc-4f4d-91b0-3747e090dba8) | Edits price, stock and tags for many products in one table |
+| [Bulk Price Update](https://apps.ikas.com/tr/uygulama/e320274b-86cf-4d16-9286-08d29e036896) | Applies a discount or a price increase to hundreds of products at once, with undo |
+| [Discount Wheel](https://apps.ikas.com/tr/uygulama/cfdb7c31-9dd7-4a07-97f0-87997a734c4e) | Spin-to-win popup that collects emails and creates a real single-use ikas coupon |
+| [Scratch Card](https://apps.ikas.com/tr/uygulama/18125e56-887a-4f01-9e61-d5cf03954f27) | Scratch card in the cart that gives a discount or free shipping as an ikas coupon |
+
+All five on one page: [umutkilbizoglu.com/uygulamalar](https://umutkilbizoglu.com/uygulamalar)
 
 **Open source**
 
@@ -26,15 +34,15 @@ I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner o
 | [chrome-link-scheduler-extension](https://github.com/umutverne/chrome-link-scheduler-extension) | Chrome extension that opens and closes links on a schedule |
 
 **Writing** (Turkish)
-- [Measuring store speed: LCP, CLS and INP in plain words](https://umutkilbizoglu.dev/blog/magaza-hizi-lcp-cls-inp)
-- [The product page that sells: title, images, description and SEO fields](https://umutkilbizoglu.dev/blog/urun-sayfasi-nasil-yazilir)
-- [ikas or Shopify? Choosing a platform in Türkiye](https://umutkilbizoglu.dev/blog/ikas-mi-shopify-mi)
-- [Store migration without losing data](https://umutkilbizoglu.dev/blog/magaza-tasima-veri-kaybi-olmadan)
+- [What I learned building apps for the ikas App Store](https://umutkilbizoglu.com/blog/ikas-uygulamasi-gelistirirken-ogrendiklerim)
+- [Measuring store speed: LCP, CLS and INP in plain words](https://umutkilbizoglu.com/blog/magaza-hizi-lcp-cls-inp)
+- [ikas or Shopify? Choosing a platform in Türkiye](https://umutkilbizoglu.com/blog/ikas-mi-shopify-mi)
+- [Store migration without losing data](https://umutkilbizoglu.com/blog/magaza-tasima-veri-kaybi-olmadan)
 
-**Stack:** TypeScript · Next.js · React · Liquid · Node.js · PostgreSQL · Prisma · Tailwind CSS · Vercel
+**Stack:** TypeScript · Next.js · React · Liquid · Node.js · PostgreSQL · Tailwind CSS · Docker
 
-**Contact:** [umutkilbizoglu.dev](https://umutkilbizoglu.dev) · [Request a quote](https://umutkilbizoglu.dev/iletisim) · [umutkilbizoglu@gmail.com](mailto:umutkilbizoglu@gmail.com) · [Instagram](https://www.instagram.com/umutkilbizoglu/) · [TikTok](https://www.tiktok.com/@umutkilbizoglu)
+**Contact:** [umutkilbizoglu.com](https://umutkilbizoglu.com) · [Request a quote](https://umutkilbizoglu.com/iletisim) · [umutkilbizoglu@gmail.com](mailto:umutkilbizoglu@gmail.com) · [Instagram](https://www.instagram.com/umutkilbizoglu/) · [TikTok](https://www.tiktok.com/@umutkilbizoglu)
 
 ---
 
-<sub>**Türkçe:** ikas ve Shopify için tema ve uygulama geliştiriyorum; iki platformda da partnerim. Kapsam yazılı, her aşama onayınızla kapanır. Proje için [teklif formu](https://umutkilbizoglu.dev/iletisim) iki dakika sürer.</sub>
+<sub>**Türkçe:** Kayseri’den, Türkiye genelindeki mağazalar için ikas ve Shopify tema ve uygulamaları geliştiriyorum; iki platformda da partnerim. Kapsam yazılı, her aşama onayınızla kapanır. Proje için [teklif formu](https://umutkilbizoglu.com/iletisim) iki dakika sürer.</sub>
