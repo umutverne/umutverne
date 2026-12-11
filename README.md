@@ -1,4 +1,4 @@
-<p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+<p align="right"><b>English</b> · <a href="https://github.com/umutverne/umutverne/blob/main/README.tr.md">Türkçe</a></p>
 
 <a href="https://umutkilbizoglu.com/en"><img src="https://umutkilbizoglu.com/og-en.jpg" alt="Umut Kılbızoğlu: ikas and Shopify stores that sell" width="100%"></a>
 
