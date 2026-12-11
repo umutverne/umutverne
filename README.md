@@ -1,41 +1,42 @@
-<a href="https://umutkilbizoglu.com"><img src="https://umutkilbizoglu.com/og.jpg" alt="Umut Kılbızoğlu: ikas ve Shopify’da satış yapan e-ticaret siteleri" width="100%"></a>
+<p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+
+<a href="https://umutkilbizoglu.com/en"><img src="https://umutkilbizoglu.com/og-en.jpg" alt="Umut Kılbızoğlu: ikas and Shopify stores that sell" width="100%"></a>
 
 ### Umut Kılbızoğlu
 
-**ikas** ve **Shopify** için tema ve uygulama geliştiriyorum; iki platformda da partnerim. Kayseri’den, Türkiye genelindeki mağazalarla çalışıyorum. Her proje yazılı kapsamla başlar, aşamalar onayınızla kapanır ve neyin değiştiği tarihiyle kayda geçer.
+I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner on both platforms. Based in Kayseri, Türkiye, working with stores across the country and abroad. Every project starts with a written scope, ships in stages you approve one by one, and keeps a dated log of what changed.
 
-**Neler yapıyorum**
-- [ikas özel tema](https://umutkilbizoglu.com/hizmetler/ikas-ozel-tema-gelistirme): markaya özel, ikas panelinden düzenlenebilen bölümler
-- [Shopify özel tema](https://umutkilbizoglu.com/hizmetler/shopify-ozel-tema-gelistirme): Online Store 2.0, Liquid ile sıfırdan
-- [ikas uygulama ve entegrasyon](https://umutkilbizoglu.com/hizmetler/ikas-uygulama-gelistirme): ikas API üzerinde stok, sipariş, fatura ve pazarlama akışları
-- [Mağaza taşıma](https://umutkilbizoglu.com/hizmetler/magaza-tasima): ikas’a ya da Shopify’a, eski adreslerin tamamı yönlendirilerek
-- [Hız ve teknik SEO](https://umutkilbizoglu.com/hizmetler/hiz-ve-teknik-seo): LCP, CLS, INP ve yapılandırılmış veri
+**What I do**
+- [Shopify custom themes](https://umutkilbizoglu.com/en/services/shopify-theme-development): Online Store 2.0, written in Liquid from scratch
+- [Store setup](https://umutkilbizoglu.com/en/services/ecommerce-store-setup) on Shopify or ikas, from payments and shipping to launch
+- [Store migrations](https://umutkilbizoglu.com/en/services/shopify-store-migration) to Shopify or ikas, with a full 301 redirect plan
+- [Web apps and SaaS](https://umutkilbizoglu.com/en/services/saas-web-app-development): Next.js, TypeScript, PostgreSQL
+- [ikas custom themes](https://umutkilbizoglu.com/hizmetler/ikas-ozel-tema-gelistirme) and [ikas apps](https://umutkilbizoglu.com/hizmetler/ikas-uygulama-gelistirme) (pages in Turkish)
 
-**ikas Uygulama Mağazası’ndaki uygulamalarım**
+**Apps on the ikas App Store**
 
-| Uygulama | Ne yapar |
+| App | What it does |
 | --- | --- |
-| [SEO Sağlık Kontrolü](https://apps.ikas.com/tr/uygulama/31efffa7-122c-4869-8863-dbd6faf115f4) | Ürünlere Google’ın gözünden puan verir, eksik SEO başlık ve açıklamalarını düzeltir |
-| [Toplu Ürün Düzenleyici](https://apps.ikas.com/tr/uygulama/b23b4195-3acc-4f4d-91b0-3747e090dba8) | Fiyat, stok ve etiketleri tek tabloda toplu düzenletir |
-| [Toplu Fiyat Güncelleme](https://apps.ikas.com/tr/uygulama/e320274b-86cf-4d16-9286-08d29e036896) | Yüzlerce ürüne tek seferde indirim ya da zam uygular, geri alınabilir |
-| [İndirim Çarkı](https://apps.ikas.com/tr/uygulama/cfdb7c31-9dd7-4a07-97f0-87997a734c4e) | E-posta karşılığında çark çevirtir, ikas’ta gerçek ve tek kullanımlık bir kupon üretir |
-| [Kazı Kazan](https://apps.ikas.com/tr/uygulama/18125e56-887a-4f01-9e61-d5cf03954f27) | Sepette kazı kazan kartıyla ikas kuponu olarak indirim ya da ücretsiz kargo verir |
+| [SEO Health Check](https://apps.ikas.com/tr/uygulama/31efffa7-122c-4869-8863-dbd6faf115f4) | Scores every product the way Google sees it and fixes missing SEO titles and descriptions |
+| [Bulk Product Editor](https://apps.ikas.com/tr/uygulama/b23b4195-3acc-4f4d-91b0-3747e090dba8) | Edits price, stock and tags for many products in one table |
+| [Bulk Price Update](https://apps.ikas.com/tr/uygulama/e320274b-86cf-4d16-9286-08d29e036896) | Applies a discount or a price increase to hundreds of products at once, with undo |
+| [Discount Wheel](https://apps.ikas.com/tr/uygulama/cfdb7c31-9dd7-4a07-97f0-87997a734c4e) | Spin-to-win popup that collects emails and creates a real single-use ikas coupon |
+| [Scratch Card](https://apps.ikas.com/tr/uygulama/18125e56-887a-4f01-9e61-d5cf03954f27) | Scratch card in the cart that gives a discount or free shipping as an ikas coupon |
 
-Beşi bir arada: [umutkilbizoglu.com/uygulamalar](https://umutkilbizoglu.com/uygulamalar)
+**Open source**
 
-**Açık kaynak**
-
-| Proje | Ne |
+| Project | What it is |
 | --- | --- |
-| [ikas-bildirimlerim](https://github.com/umutverne/ikas-bildirimlerim) | ikas siparişlerini Telegram, WhatsApp ve e-postayla bildiren çok mağazalı servis (Node.js, SQLite, Docker) |
-| [shop-the-look-demo](https://github.com/umutverne/shop-the-look-demo) | Shopify ve ikas temaları için “Bu görünümü yakala” bölümü ([canlı demo](https://umutverne.github.io/shop-the-look-demo/)) |
+| [ikas-bildirimlerim](https://github.com/umutverne/ikas-bildirimlerim) | Multi-store service that sends ikas order notifications via Telegram, WhatsApp and email (Node.js, SQLite, Docker) |
+| [shop-the-look-demo](https://github.com/umutverne/shop-the-look-demo) | Drop-in "Shop the Look" section for Shopify and ikas themes ([live demo](https://umutverne.github.io/shop-the-look-demo/)) |
 
-**Yazılar**
-- [ikas uygulaması geliştirirken öğrendiklerim](https://umutkilbizoglu.com/blog/ikas-uygulamasi-gelistirirken-ogrendiklerim)
-- [Mağaza hızı: LCP, CLS ve INP sade bir dille](https://umutkilbizoglu.com/blog/magaza-hizi-lcp-cls-inp)
-- [ikas mı Shopify mı? Türkiye’de platform seçimi](https://umutkilbizoglu.com/blog/ikas-mi-shopify-mi)
-- [Veri kaybetmeden mağaza taşıma](https://umutkilbizoglu.com/blog/magaza-tasima-veri-kaybi-olmadan)
+**Case study:** [KVOX, a custom Shopify theme](https://umutkilbizoglu.com/en/work/kvox)
 
-**Kullandıklarım:** TypeScript · Next.js · React · Liquid · Node.js · PostgreSQL · Tailwind CSS · Docker
+**Writing** (in Turkish)
+- [What I learned building apps for the ikas App Store](https://umutkilbizoglu.com/blog/ikas-uygulamasi-gelistirirken-ogrendiklerim)
+- [Measuring store speed: LCP, CLS and INP in plain words](https://umutkilbizoglu.com/blog/magaza-hizi-lcp-cls-inp)
+- [ikas or Shopify? Choosing a platform in Türkiye](https://umutkilbizoglu.com/blog/ikas-mi-shopify-mi)
 
-**İletişim:** [umutkilbizoglu.com](https://umutkilbizoglu.com) · [Teklif formu](https://umutkilbizoglu.com/iletisim) · [umutkilbizoglu@gmail.com](mailto:umutkilbizoglu@gmail.com) · [Instagram](https://www.instagram.com/umutkilbizoglu/) · [TikTok](https://www.tiktok.com/@umutkilbizoglu)
+**Stack:** TypeScript · Next.js · React · Liquid · Node.js · PostgreSQL · Tailwind CSS · Docker
+
+**Contact:** [umutkilbizoglu.com/en](https://umutkilbizoglu.com/en) · [umutkilbizoglu@gmail.com](mailto:umutkilbizoglu@gmail.com) · [Instagram](https://www.instagram.com/umutkilbizoglu/) · [TikTok](https://www.tiktok.com/@umutkilbizoglu)
