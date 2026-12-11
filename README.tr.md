@@ -1,4 +1,4 @@
-<p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
+<p align="right"><a href="https://github.com/umutverne">English</a> · <b>Türkçe</b></p>
 
 <a href="https://umutkilbizoglu.com"><img src="https://umutkilbizoglu.com/og.jpg" alt="Umut Kılbızoğlu: ikas ve Shopify’da satış yapan e-ticaret siteleri" width="100%"></a>
 
