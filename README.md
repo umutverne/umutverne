@@ -11,7 +11,8 @@ I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner o
 - [Store setup](https://umutkilbizoglu.com/en/services/ecommerce-store-setup) on Shopify or ikas, from payments and shipping to launch
 - [Store migrations](https://umutkilbizoglu.com/en/services/shopify-store-migration) to Shopify or ikas, with a full 301 redirect plan
 - [Web apps and SaaS](https://umutkilbizoglu.com/en/services/saas-web-app-development): Next.js, TypeScript, PostgreSQL
-- [ikas custom themes](https://umutkilbizoglu.com/hizmetler/ikas-ozel-tema-gelistirme) and [ikas apps](https://umutkilbizoglu.com/hizmetler/ikas-uygulama-gelistirme) (pages in Turkish)
+- [ikas custom themes](https://umutkilbizoglu.com/en/services/ikas-theme-development) for brands selling in Türkiye, coded from scratch and editable from the ikas panel
+- [ikas apps and integrations](https://umutkilbizoglu.com/hizmetler/ikas-uygulama-gelistirme) on the ikas API (page in Turkish)
 
 **Apps on the ikas App Store**
 
