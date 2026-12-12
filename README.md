@@ -29,7 +29,6 @@ I build **ikas** and **Shopify** storefront themes and apps, and I'm a partner o
 | Project | What it is |
 | --- | --- |
 | [ikas-bildirimlerim](https://github.com/umutverne/ikas-bildirimlerim) | Multi-store service that sends ikas order notifications via Telegram, WhatsApp and email (Node.js, SQLite, Docker) |
-| [shop-the-look-demo](https://github.com/umutverne/shop-the-look-demo) | Drop-in "Shop the Look" section for Shopify and ikas themes ([live demo](https://umutverne.github.io/shop-the-look-demo/)) |
 
 **Case study:** [KVOX, a custom Shopify theme](https://umutkilbizoglu.com/en/work/kvox)
 

@@ -30,7 +30,6 @@ Beşi bir arada: [umutkilbizoglu.com/uygulamalar](https://umutkilbizoglu.com/uyg
 | Proje | Ne |
 | --- | --- |
 | [ikas-bildirimlerim](https://github.com/umutverne/ikas-bildirimlerim) | ikas siparişlerini Telegram, WhatsApp ve e-postayla bildiren çok mağazalı servis (Node.js, SQLite, Docker) |
-| [shop-the-look-demo](https://github.com/umutverne/shop-the-look-demo) | Shopify ve ikas temaları için “Bu görünümü yakala” bölümü ([canlı demo](https://umutverne.github.io/shop-the-look-demo/)) |
 
 **Yazılar**
 - [ikas uygulaması geliştirirken öğrendiklerim](https://umutkilbizoglu.com/blog/ikas-uygulamasi-gelistirirken-ogrendiklerim)
